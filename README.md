@@ -8,7 +8,7 @@ dan rata-rata. Arahkan ke telapak tangan, cangkir kopi, atau kabel yang
 kepanasan, dan polanya langsung kelihatan.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/z_ZG67lTI2A
 
 ## Komponen
 
